@@ -189,4 +189,4 @@ This boundary prevents an automatic pass from inventing documentation, changing 
 Use `./build/pony_lint_mcp_test` for the Pony MCP integration test alone.
 
 ## Acknowledgments
-Built for the [Pony programming language](https://ponylang.io) and [`ponylang/ponyc`](https://github.com/ponylang/ponyc). Build flags and platform presets derive from official [Building `ponyc` from Source](https://ponylang.io) and [Custom `ponyc` Builds](https://ponylang.io) documentation. Special thanks to the Pony Developers & Contributors.
+Built for the [Pony programming language](https://ponylang.io) and [`ponylang/ponyc`](https://github.com/ponylang/ponyc).
