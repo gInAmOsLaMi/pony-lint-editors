@@ -23,17 +23,12 @@ No Rust toolchain is required. The Zed MCP integration uses the documented `cont
 ## Build and install
 
 Clone the repository
-```bash
+
+``` sh
    git clone https://github.com/gInAmOsLaMi/pony-lint-editors).git
    cd pony-lint-editors
+   ./install.sh
 ```
-
-From this directory:
-
-```sh
-./install.sh
-```
-
 The installer builds both executables, runs tests, creates the VS Code `.vsix`, and installs all components under `installed/`. It does not write to home-directory editor folders.
 
 To build and test without packaging:
