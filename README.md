@@ -22,6 +22,12 @@ No Rust toolchain is required. The Zed MCP integration uses the documented `cont
 
 ## Build and install
 
+Clone the repository
+```bash
+   git clone https://github.com/gInAmOsLaMi/pony-lint-editors).git
+   cd pony-lint-editors
+```
+
 From this directory:
 
 ```sh
