@@ -1,0 +1,9 @@
+{
+  "context_servers": {
+    "pony-lint-fixer": {
+      "command": "/absolute/path/to/pony-lint-editors/build/pony_lint_mcp",
+      "args": [],
+      "env": {}
+    }
+  }
+}

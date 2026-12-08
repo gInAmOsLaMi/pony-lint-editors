@@ -1,0 +1,11 @@
+id = "pony-lint-fixer"
+name = "Pony Lint Fixer"
+version = "0.1.0"
+schema_version = 1
+authors = ["Eplok"]
+description = "Pony language support and conservative formatting through pony-lint."
+repository = "https://github.com/eplok/pony-lint-editors"
+
+[grammars.pony]
+repository = "https://github.com/tree-sitter-grammars/tree-sitter-pony"
+rev = "73ff874ae4c9e9b45462673cbc0a1e350e2522a7"

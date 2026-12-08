@@ -1,0 +1,9 @@
+{
+  "packages": [],
+  "deps": [],
+  "info": {
+    "name": "pony-lint-fixer",
+    "description": "Conservative automatic fixes for pony-lint diagnostics",
+    "version": "0.1.0"
+  }
+}

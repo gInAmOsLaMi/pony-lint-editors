@@ -1,0 +1,11 @@
+[
+  {
+    "label": "Pony Lint: fix workspace",
+    "command": "pony_lint_fixer",
+    "args": ["--corral", "$ZED_WORKTREE_ROOT"],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": false,
+    "allow_concurrent_runs": false,
+    "reveal": "always"
+  }
+]

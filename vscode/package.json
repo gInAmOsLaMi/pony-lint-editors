@@ -1,0 +1,48 @@
+{
+  "name": "pony-lint",
+  "displayName": "Pony Lint Fixer",
+  "description": "Pony diagnostics and conservative automatic fixes using pony-lint and pony_lint_fixer.",
+  "version": "0.1.0",
+  "publisher": "Albert L. Delima - gInAmos LaMi",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Formatters",
+    "Linters",
+    "Programming Languages"
+  ],
+  "activationEvents": [
+    "onLanguage:pony",
+    "onCommand:ponyLint.fixWorkspace"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "ponyLint.fixWorkspace",
+        "title": "Pony Lint: Fix Workspace"
+      },
+      {
+        "command": "ponyLint.fixFile",
+        "title": "Pony Lint: Fix Current File"
+      }
+    ],
+    "configuration": {
+      "title": "Pony Lint Fixer",
+      "properties": {
+        "ponyLint.fixerPath": {
+          "type": "string",
+          "default": "pony_lint_fixer",
+          "description": "Path to the pony_lint_fixer executable."
+        },
+        "ponyLint.useCorral": {
+          "type": "boolean",
+          "default": true,
+          "description": "Run pony-lint through Corral so project packages resolve."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "languages": {
+    "Pony": {
+      "tab_size": 2,
+      "hard_tabs": false,
+      "formatter": {
+        "external": {
+          "command": "/absolute/path/to/pony-lint-editors/bin/pony-lint-format",
+          "arguments": ["{buffer_path}"]
+        }
+      },
+      "format_on_save": "off"
+    }
+  }
+}

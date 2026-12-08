@@ -1,0 +1,8 @@
+name = "Pony"
+grammar = "pony"
+path_suffixes = ["pony"]
+line_comments = ["//"]
+tab_size = 2
+hard_tabs = false
+increase_indent_pattern = "^\\s*(actor|class|primitive|interface|trait|struct|fun|be|new|if|ifdef|iftype|for|while|repeat|try|with|match|recover|object|else|elseif|until)\\b.*$"
+decrease_indent_pattern = "^\\s*(end|else|elseif|until)\\b.*$"
